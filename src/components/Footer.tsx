@@ -9,7 +9,6 @@ const Footer = () => {
   const links = [
     { label: ui.footer.services[lang], href: "/#services" },
     { label: ui.footer.portfolio[lang], href: "/#portfolio" },
-    { label: ui.footer.testimonials[lang], href: "/#testimonials" },
     { label: ui.footer.contact[lang], href: "/contact" },
   ];
   return (
