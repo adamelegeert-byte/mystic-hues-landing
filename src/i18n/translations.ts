@@ -7,7 +7,6 @@ export const ui = {
     services: { fr: "Services", en: "Services" },
     about: { fr: "Nous", en: "About Us" },
     portfolio: { fr: "Portfolio", en: "Portfolio" },
-    testimonials: { fr: "Témoignages", en: "Testimonials" },
     contact: { fr: "Contact", en: "Contact" },
     cta: { fr: "Commencer", en: "Get Started" },
   },
@@ -112,36 +111,6 @@ export const ui = {
       Événementiel: { fr: "Événementiel", en: "Events" },
     } as Record<string, { fr: string; en: string }>,
   },
-  testimonials: {
-    eyebrow: { fr: "Ils nous adorent", en: "Client Love" },
-    title: { fr: "Ce qu'ils disent", en: "What They Say" },
-    items: [
-      {
-        quote: {
-          fr: "Ils n'ont pas juste créé du contenu, ils ont bâti tout un univers visuel autour de notre marque. Les ventes ont augmenté de 40 % en trois mois.",
-          en: "They didn't just create content. They built an entire visual universe around our brand. Sales increased 40% in three months.",
-        },
-        name: { fr: "Sophie Martin", en: "Sophie Martin" },
-        role: { fr: "CEO, Luxe Cosmetics", en: "CEO, Luxe Cosmetics" },
-      },
-      {
-        quote: {
-          fr: "La stratégie était nette, l'exécution impeccable. Notre engagement social a triplé et nous avons enfin une voix de marque cohérente.",
-          en: "The strategy was sharp, the execution flawless. Our social engagement tripled and we finally had a cohesive brand voice.",
-        },
-        name: { fr: "Antoine Duval", en: "Antoine Duval" },
-        role: { fr: "Fondateur, Maison Duval", en: "Founder, Maison Duval" },
-      },
-      {
-        quote: {
-          fr: "Travailler avec cette équipe, c'est comme avoir un département créatif interne. Ils ont compris notre vision dès le premier jour.",
-          en: "Working with this team felt like having an in-house creative department. They understood our vision from day one.",
-        },
-        name: { fr: "Clara Rodriguez", en: "Clara Rodriguez" },
-        role: { fr: "Directrice Marketing, Atelier Blanc", en: "Marketing Director, Atelier Blanc" },
-      },
-    ],
-  },
   contact: {
     eyebrow: { fr: "Parlons-en", en: "Let's Talk" },
     title: { fr: "Lancez votre projet", en: "Start Your Project" },
@@ -179,7 +148,6 @@ export const ui = {
   footer: {
     services: { fr: "Services", en: "Services" },
     portfolio: { fr: "Portfolio", en: "Portfolio" },
-    testimonials: { fr: "Témoignages", en: "Testimonials" },
     contact: { fr: "Contact", en: "Contact" },
     rights: { fr: "SKISS. Tous droits réservés.", en: "SKISS. All rights reserved." },
   },
