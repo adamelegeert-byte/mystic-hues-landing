@@ -8,6 +8,7 @@ import Nous from "./pages/Nous";
 import Contact from "./pages/Contact";
 import ProjectPage from "./pages/projets/ProjectPage";
 import NotFound from "./pages/NotFound";
+import Formation from "./pages/Formation";
 import ScrollToTop from "./components/ScrollToTop";
 import SuiviPages from "./components/SuiviPages";
 import { LanguageProvider } from "./i18n/LanguageContext";
@@ -28,6 +29,7 @@ const App = () => (
             <Route path="/nous" element={<Nous />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/projets/:slug" element={<ProjectPage />} />
+            <Route path="/formation" element={<Formation />} />
 
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />
