@@ -16,6 +16,7 @@ const Navbar = () => {
     { label: ui.nav.services[lang], href: "/#services" },
     { label: ui.nav.about[lang], href: "/nous" },
     { label: ui.nav.portfolio[lang], href: "/#portfolio" },
+    { label: ui.nav.training[lang], href: "/formation" },
     { label: ui.nav.contact[lang], href: "/contact" },
   ];
 

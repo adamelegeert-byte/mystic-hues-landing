@@ -7,6 +7,7 @@ export const ui = {
     services: { fr: "Services", en: "Services" },
     about: { fr: "Nous", en: "About Us" },
     portfolio: { fr: "Portfolio", en: "Portfolio" },
+    training: { fr: "Formation", en: "Training" },
     contact: { fr: "Contact", en: "Contact" },
     cta: { fr: "Commencer", en: "Get Started" },
   },
